@@ -1,0 +1,6 @@
+@YoussefWebApp_HostAddress = http://localhost:5190
+
+GET {{YoussefWebApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
